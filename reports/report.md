@@ -1,6 +1,6 @@
 # BDI terminologie-rapport
 
-Gegenereerd op 2026-11-30 — 70 pagina's, 59 gedefinieerde begrippen, 259 bevindingen.
+Gegenereerd op 2026-12-07 — 70 pagina's, 59 gedefinieerde begrippen, 259 bevindingen.
 
 | Ernst | Aantal |
 | --- | ---: |
